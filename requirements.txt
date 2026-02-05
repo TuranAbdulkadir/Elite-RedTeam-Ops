@@ -1,0 +1,7 @@
+dnslib>=0.9.18
+cryptography>=3.4.8
+dnspython>=2.1.0
+scapy>=2.4.5
+psutil>=5.8.0
+paramiko>=2.7.2
+requests>=2.25.1
