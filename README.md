@@ -6,16 +6,16 @@
   <img src="https://img.shields.io/badge/Python-3.8+-blue?style=for-the-badge&logo=python"/>
 </p>
 
-## ⚠️ DISCLAIMER
+## 🛑 ⚠️ STRICT DISCLAIMER & LEGAL WARNING ⚠️ 🛑
 
-**This repository is for EDUCATIONAL and AUTHORIZED SECURITY TESTING purposes ONLY.**
+> **THIS REPOSITORY IS FOR EDUCATIONAL, RESEARCH, AND AUTHORIZED SECURITY TESTING PURPOSES ONLY.**
 
-These tools demonstrate advanced offensive security techniques. Unauthorized use is:
-- **Illegal** under computer crime laws worldwide
-- **Unethical** and against professional standards
-- **Not condoned** by the author
+These tools demonstrate advanced offensive security techniques used by Advanced Persistent Threats (APTs) and modern malware. Any unauthorized use of these tools against networks, systems, or endpoints without explicit, written permission is:
+- **STRICTLY ILLEGAL** under computer crime laws worldwide.
+- **UNETHICAL** and a violation of professional security standards.
+- **ABSOLUTELY NOT CONDONED** by the author.
 
-Always obtain written permission before testing.
+The author assumes no liability and is not responsible for any misuse or damage caused by these tools. **USE AT YOUR OWN RISK AND ALWAYS OBTAIN WRITTEN CONSENT.**
 
 ---
 
